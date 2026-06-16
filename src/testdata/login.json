@@ -1,0 +1,7 @@
+{
+  "BaseURL": "https://www.saucedemo.com/",
+  "LoginDetails": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  }
+}
